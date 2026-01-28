@@ -1,0 +1,32 @@
+#cache
+*.swp
+*.swo
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#virtual environments
+
+venv/
+env/
+.venv/
+
+#logi
+*.log
+
+#build artefakty
+dist/
+build/
+*.egg-info/
+
+#big data
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.mat
+
+stare_wyniki/*
+
